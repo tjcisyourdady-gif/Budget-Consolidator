@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "app_id": "budget-consolidator",
+  "version": "2.2.0",
+  "released_at": "2026-12-04T15:42:39+08:00",
+  "url": "https://github.com/tjcisyourdady-gif/Budget-Consolidator/releases/download/v2.2.0/BudgetConsolidator_2.2.0_update.zip",
+  "sha256": "feca83214db578307689e95d8a28ffead394ba72c243c4d33362ce3a4561c191",
+  "size_bytes": 14143369,
+  "notes": "V2.2.0 重大更新：1. 每张 Sheet 支持手选合并依据（自动识别/按指定列/按行标题层级/按行列坐标/仅生成罗列表）；2. 深度兼容中鸿等单位衍生孵化模板（双编码列智能择优、容错辅助check列与账龄年份批注、单位新增附表自动降级为罗列表并合并扩展列）；3. 新增 GitHub 国内直连自动更新（启动后台检测、SHA-256校验、一键热重启替换且保留本地单位配置）。"
+}
