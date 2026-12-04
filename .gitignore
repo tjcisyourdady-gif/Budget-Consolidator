@@ -1,0 +1,19 @@
+# Python & PyInstaller
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+_update_tmp/
+
+# Local user state, saved profiles & business Excel data (NEVER commit)
+profiles/
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.zip
+*.exe
+*.bak
+.env
+.release-secrets/
